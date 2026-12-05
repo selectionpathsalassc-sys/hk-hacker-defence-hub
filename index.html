@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HK HACKER DEFENCE HUB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5f9;color:#172033}
+header{background:#101d35;color:white;padding:25px 15px;text-align:center}
+header h1{margin:5px;color:#55c8ff;font-size:30px}
+header p{margin:8px}
+nav{background:#172b4d;padding:14px;text-align:center;position:sticky;top:0}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(120deg,#10213d,#075b91);color:white;text-align:center;padding:55px 15px}
+.hero h2{font-size:28px}
+.btn{display:inline-block;background:#09a5e8;color:white;padding:12px 20px;border-radius:7px;text-decoration:none;margin:8px;border:0;cursor:pointer}
+section{padding:25px 15px;max-width:1000px;margin:auto}
+h2.title{text-align:center;color:#075b91}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 3px 12px #00000012}
+.card h3{color:#075b91}
+.card a{color:#087cb8;font-weight:bold}
+input[type=radio]{margin:12px}
+footer{background:#101d35;color:white;text-align:center;padding:25px}
+.small{color:#64748b;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>HK HACKER</h1>
+<h2>DEFENCE HUB</h2>
+<p>YOUR PREPARATION, OUR PLATFORM</p>
+<p>INDIAN AIR FORCE EXAM PREPARATION</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#videos">Videos</a>
+<a href="#notes">PDF Notes</a>
+<a href="#test">Mock Test</a>
+<a href="#updates">Updates</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>WELCOME TO HK HACKER DEFENCE HUB</h2>
+<p>Prepare for your Indian Air Force Dream.</p>
+<p>X GROUP | Y GROUP | MEDICAL ASSISTANT</p>
+<a class="btn" href="#courses">START LEARNING</a>
+<a class="btn" href="#test">ATTEMPT TEST</a>
+</div>
+
+<section id="courses">
+<h2 class="title">OUR COURSES</h2>
+<div class="grid">
+<div class="card">
+<h3>AIR FORCE X GROUP</h3>
+<p>Technical Group Preparation</p>
+<a href="#videos">Explore Course →</a>
+</div>
+<div class="card">
+<h3>AIR FORCE Y GROUP</h3>
+<p>Non Technical Group Preparation</p>
+<a href="#videos">Explore Course →</a>
+</div>
+<div class="card">
+<h3>MEDICAL ASSISTANT</h3>
+<p>Medical Assistant Preparation</p>
+<a href="#videos">Explore Course →</a>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">01/28 ENGLISH ALPHA BATCH</h2>
+<div class="card">
+<h3>ENGLISH ALPHA BATCH</h3>
+<p>X GROUP + Y GROUP + MEDICAL ASSISTANT</p>
+<p>Complete English Preparation</p>
+<a class="btn" href="#videos">OPEN BATCH</a>
+</div>
+</section>
+
+<section id="videos">
+<h2 class="title">VIDEO CLASSES</h2>
+<div class="grid">
+<div class="card">
+<h3>ENGLISH CLASSES</h3>
+<p>Watch your English lessons here.</p>
+<p class="small">Video links will be added soon.</p>
+</div>
+<div class="card">
+<h3>GRAMMAR CLASSES</h3>
+<p>Learn grammar topic by topic.</p>
+<p class="small">Video links will be added soon.</p>
+</div>
+<div class="card">
+<h3>PRACTICE CLASSES</h3>
+<p>Prepare with practice sessions.</p>
+<p class="small">Video links will be added soon.</p>
+</div>
+</div>
+</section>
+
+<section id="notes">
+<h2 class="title">PDF NOTES</h2>
+<div class="card">
+<h3>ENGLISH STUDY MATERIAL</h3>
+<p>Study notes and practice PDFs.</p>
+<p class="small">PDF links will be added soon.</p>
+</div>
+</section>
+
+<section id="test">
+<h2 class="title">ONLINE MOCK TEST</h2>
+<div class="card">
+<h3>ENGLISH MINI TEST</h3>
+<p>Q1. Choose the correct synonym of HAPPY.</p>
+<label><input type="radio" name="q1" value="a"> Sad</label><br>
+<label><input type="radio" name="q1" value="b"> Joyful</label><br>
+<label><input type="radio" name="q1" value="c"> Angry</label><br>
+<button class="btn" onclick="checkAnswer()">SUBMIT ANSWER</button>
+<p id="result"></p>
+</div>
+</section>
